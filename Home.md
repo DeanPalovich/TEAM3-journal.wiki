@@ -1,1 +1,1 @@
-Welcome to the TEAM3-journal wiki!
+Documentation [br]
