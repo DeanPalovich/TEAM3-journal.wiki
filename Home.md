@@ -159,5 +159,5 @@ Add Alternate DNS 172.16.1.13
 
 IF PROBLEMS WITH INTERCONNECTIVITY PERSIST, DISABLE WINDOWS FIREWALL FOR WINDOWS MACHINES
 
-Group Network Diagram:
+# Group Network Diagram:
 [TEAM3 Local Network.pdf](https://github.com/DeanPalovich/TEAM3-journal/files/11133339/TEAM3.Local.Network.pdf)
