@@ -62,28 +62,35 @@ After reboot the server should be good to go as the initial DC
 
 ## **Mgmt1:**
 
-Set Ip to: 172.16.1.14
+Basic Config:
 
-Subnet mask to 255.255.255.0
+* Set Ip to: 172.16.1.14
 
-Gateway to 172.16.1.2
+* Subnet mask to 255.255.255.0
 
-preferred DNS server: 172.16.1.12
+* Gateway to 172.16.1.2
 
-Alternate DNS 172.16.1.13
+* preferred DNS server: 172.16.1.12
 
-Hostname: mgmt1-team3
+* Alternate DNS 172.16.1.13
 
-Join domain team3.local
+* Hostname: mgmt1-team3
+
+* Join domain team3.local
 
 Install some basic server roles and features to mgmt1
-	ADDS and ADLDS Tools
-	DHCP Tools
-	DNS Tools
-	FS Tools
+
+* ADDS and ADLDS Tools
+	
+* DHCP Tools
+	
+* DNS Tools
+	
+* FS Tools
 
 Connect dc1 to mgmt server list 
-	Make sure to also right click it and “Manage as…” a domain admin
+	
+> Make sure to also right click it and “Manage as…” a domain admin
 
 Add a named domain admin account and a named domain account through Users and Computers list
 
@@ -94,19 +101,19 @@ Create a reverse lookup zone within DNS manager for the 172.16.1 network
 
 ## **DC2:**
 
-THIS WAS DONE AFTER MGMT SETUP
+**THIS WAS DONE AFTER MGMT SETUP**
 
 Perform the same basic config like the last DC
 	
-IP: 172.16.1.13
+* IP: 172.16.1.13
 	
-Netmask: 255.255.255.0
+* Netmask: 255.255.255.0
 	
-Gateway: 172.16.1.2
+* Gateway: 172.16.1.2
 	
-DNS: 172.16.1.12
+* DNS: 172.16.1.12
 	
-Hostname: dc2-team3
+* Hostname: dc2-team3
 
 After basic configuration, add the DC2 to your domain through sconfig
 
@@ -157,7 +164,7 @@ Change hostname and enter domain name
 
 Add Alternate DNS 172.16.1.13
 
-IF PROBLEMS WITH INTERCONNECTIVITY PERSIST, DISABLE WINDOWS FIREWALL FOR WINDOWS MACHINES
+**IF PROBLEMS WITH INTERCONNECTIVITY PERSIST, DISABLE WINDOWS FIREWALL FOR WINDOWS MACHINES**
 
 # Group Network Diagram:
 [TEAM3 Local Network.pdf](https://github.com/DeanPalovich/TEAM3-journal/files/11133339/TEAM3.Local.Network.pdf)
