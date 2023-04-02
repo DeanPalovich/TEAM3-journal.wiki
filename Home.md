@@ -1,6 +1,6 @@
 Documentation:
 
-**FW:**
+## **FW:**
 
 Select interface 2 
 
@@ -10,8 +10,7 @@ Wan upstream gateway: 10.0.17.2
 
 Lan IP address: 172.16.1.2/24
 
-
-**W1:** 
+## **W1:** 
 
 Go into Ethernet settings and change ipv4 network address to 172.16.1.100
 
@@ -37,8 +36,7 @@ DNS to 8.8.8.8
 
 Uncheck block RFC1918 Private Networks 
 
-
-**DC1:**
+## **DC1:**
 
 Perform basic configurations to start, type sconfig
 
@@ -62,8 +60,7 @@ Create the new domain forest using the initial DC and elevate it to a DC
 
 After reboot the server should be good to go as the initial DC
 
-
-**Mgmt1:**
+## **Mgmt1:**
 
 Set Ip to: 172.16.1.14
 
@@ -95,7 +92,7 @@ Add -adm to the Domain Admins group
 Create a reverse lookup zone within DNS manager for the 172.16.1 network
 
 
-**DC2:**
+## **DC2:**
 
 THIS WAS DONE AFTER MGMT SETUP
 
@@ -114,7 +111,7 @@ Hostname: dc2-team3
 After basic configuration, add the DC2 to your domain through sconfig
 
 
-**Mgmt1:**
+## **Mgmt1:**
 
 Connect dc2 to mgmt server list.
 
@@ -129,7 +126,7 @@ Input necessary domain information
 Once completed DC2 is now a second domain controller for team3.local
 
 
-**W1:**
+## **W1:**
 
 Once domain is set up 
 
@@ -142,7 +139,7 @@ Change preferred DNS server: 172.16.1.12
 Alternate DNS 172.16.1.13
 
 
-**W2:**
+## **W2:**
 
 Once domain is established
 
