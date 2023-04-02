@@ -24,17 +24,17 @@ Rename system to wks1-team3
 
 Navigate to FW IP address through a browser and follow the PFSense setup wizard
 		
-User: admin
+* User: admin
 		
-Pass: pfsense
+* Pass: pfsense
 
-Change hostname to fw1-team3
+* * Change hostname to fw1-team3
 
-Domain to team3.local
+* * Domain to team3.local
 
-DNS to 8.8.8.8
+* * DNS to 8.8.8.8
 
-Uncheck block RFC1918 Private Networks 
+* * Uncheck block RFC1918 Private Networks 
 
 ## **DC1:**
 
