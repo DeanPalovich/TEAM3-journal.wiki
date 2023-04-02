@@ -170,4 +170,5 @@ Add Alternate DNS 172.16.1.13
 
 ## Group Network Diagram:
 
-![TEAM3 Local Network](https://user-images.githubusercontent.com/89813772/229379711-c7e91959-5a0e-44ee-93a3-074af66b1e84.png)
+![TEAM3 Local Network (2)](https://user-images.githubusercontent.com/89813772/229379801-01510329-c365-455e-8bed-a93c0fac9b31.png)
+
