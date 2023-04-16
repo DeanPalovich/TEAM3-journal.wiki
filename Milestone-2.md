@@ -14,10 +14,15 @@ Create two new admin accounts, one named deployer
 Utilize yum to install the DHCP services
 
 Configure the DHCP service
-* nano /etc/dhcp/dhcpd.conf
+>  nano /etc/dhcp/dhcpd.conf
 
 Add a new line below the commented out text
 > subnet 172.16.1.0 netmask 255.255.255.0 {
+>        option routers 172.16.1.2;
+>        option subnet-mask 255.255.255.0;
+>        option domain-name "team3.local";
+>        option domain-name-servers 172.16.1.12, 172.16.1.13;
+>        range 172.16.1.100 172.16.1.150;
 
 
 ### DHCP 2
