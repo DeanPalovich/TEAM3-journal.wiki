@@ -3,10 +3,16 @@
 # TEAM 3 FINAL WIKI
 ## Documentation:
 ### **DHCP**
-sudo nano installer00
-set Ip 172.16.1.10 /24
-set Ip gateway to 172.16.1.2
-set dns servers to 172.16.1.12,172.16.1.13 
+Configure basic IP addressing and gateway through nmtui
+* IP: 172.16.1.10
+* DNS Servers: 172.16.1.12,13
+* Gateway: 172.16.1.2
+* Hostname: DHCP1-TEAM3
+Create two new admin accounts, one named deployer
+Utilize yum to install DHCP services
+Configure the DHCP service
+* nano /etc/dhcp/dhcpd.conf
+
 
 
 sudo yum install dhcp
