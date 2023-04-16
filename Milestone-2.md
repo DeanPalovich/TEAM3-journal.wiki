@@ -22,13 +22,13 @@ Add a new few lines below the commented out text
 
 `      option routers 172.16.1.2;`
 
-`option subnet-mask 255.255.255.0;`
+`      option subnet-mask 255.255.255.0;`
 
-`option domain-name "team3.local";`
+`      option domain-name "team3.local";`
 
-`option domain-name-servers 172.16.1.12, 172.16.1.13;`
+`      option domain-name-servers 172.16.1.12, 172.16.1.13;`
 
-`range 172.16.1.100 172.16.1.150;`
+`      range 172.16.1.100 172.16.1.150;`
 
 ### DHCP 2
 sudo nano installer00
