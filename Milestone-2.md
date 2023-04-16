@@ -1,7 +1,7 @@
 
 ***
 # Documentation:
-## Mgmt1
+## **MGMT1**
 ### Updates
 Update all DNS records as systems are added and IPs are configured
 
@@ -126,7 +126,7 @@ After the key is copied onto all the corresponding systems, enable the SSH authe
 
 After completion all systems with the copied RSA key should allow free (passwordless) access to the systems through SSH
 
-## UTIL
+## **UTIL**
 ### Config
 Power on the system and log in
 
