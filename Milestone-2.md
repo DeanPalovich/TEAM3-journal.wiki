@@ -31,6 +31,10 @@ Add a few lines detailing the IP range and network information for the service
 
 `      range 172.16.1.100 172.16.1.150;`
 
+Save the changes and quit the config file
+
+Start the DHCP service using the default `systemctl` command and enable it to run on boot
+
 ### DHCP 2
 sudo nano installer00
 set Ip 172.16.1.11 /24
