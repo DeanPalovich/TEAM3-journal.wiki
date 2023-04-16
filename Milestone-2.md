@@ -14,7 +14,7 @@ vi /etc/dhcp/dhcpd.conf
 router
 dns servers 172.16.1.12,172.16.1.13
 range
-
+systemctl start dhcp 
 ### DHCP 2
 
 ## Network Diagram:
