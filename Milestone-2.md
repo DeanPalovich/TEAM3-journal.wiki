@@ -13,14 +13,6 @@ Utilize yum to install DHCP services
 Configure the DHCP service
 * nano /etc/dhcp/dhcpd.conf
 
-
-
-sudo yum install dhcp
-vi /etc/dhcp/dhcpd.conf
-router
-dns servers 172.16.1.12,172.16.1.13
-range
-systemctl start dhcp 
 ### DHCP 2
 sudo nano installer00
 set Ip 172.16.1.11 /24
