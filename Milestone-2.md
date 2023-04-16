@@ -8,6 +8,7 @@ Configure basic IP addressing and gateway through nmtui
 * DNS Servers: 172.16.1.12,13
 * Gateway: 172.16.1.2
 * Hostname: DHCP1-TEAM3
+
 Create two new admin accounts, one named deployer
 Utilize yum to install DHCP services
 Configure the DHCP service
