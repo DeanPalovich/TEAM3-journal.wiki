@@ -10,7 +10,9 @@ Configure basic IP addressing and gateway through nmtui
 * Hostname: DHCP1-TEAM3
 
 Create two new admin accounts, one named deployer
+
 Utilize yum to install DHCP services
+
 Configure the DHCP service
 * nano /etc/dhcp/dhcpd.conf
 
