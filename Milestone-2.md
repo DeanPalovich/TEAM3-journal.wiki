@@ -41,7 +41,7 @@ Configure the firewall to intake incoming DHCP requests
 
 > Always add the --permanent to allow it to stay after restart
 
-For redundancy move onto DHCP2 configuration, but now that DHCP is working, WKS1-2 can ran using DHCP
+For redundancy move onto [DHCP2 configuration](https://github.com/DeanPalovich/TEAM3-journal/wiki/Milestone-2#dhcp-2), but now that DHCP is working, WKS1-2 can ran using DHCP
 
 ### WKS1-2
 Navigate into the workstation
