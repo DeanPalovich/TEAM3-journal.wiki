@@ -41,7 +41,7 @@ Configure the firewall to intake incoming DHCP requests
 
 > Always add the --permanent to allow it to stay after restart
 
-For redundancy move onto [DHCP2 configuration](https://github.com/DeanPalovich/TEAM3-journal/wiki/Milestone-2#dhcp-2), but now that DHCP is working, WKS1-2 can ran using DHCP
+For redundancy configure DHCP2 in the same manner, but now that DHCP is working, [WKS1-2](https://github.com/DeanPalovich/TEAM3-journal/wiki/Milestone-2#wks1-2) can ran using DHCP
 
 ### WKS1-2
 Navigate into the workstation
@@ -51,20 +51,7 @@ Head to the ethernet adapter options and click properties
 Locate IPv4 and change the IPs and DNS to utilize DHCP to get appropriate addressing
 
 Verify by checking `ipconfig /all` to see the DHCP server IP and new address
-  
-### DHCP 2
-sudo nano installer00
-set Ip 172.16.1.11 /24
-set Ip gateway to 172.16.1.2
-set dns servers to 172.16.1.12,172.16.1.13 
-
-
-sudo yum install dhcp
-vi /etc/dhcp/dhcpd.conf
-router
-dns servers 172.16.1.12,172.16.1.13
-range
-systemctl start dhcp 
+   
 ## Network Diagram:
 
 ![TEAM3 Local Network](https://user-images.githubusercontent.com/89813772/232334594-d181adcb-e330-4a4c-803e-52661e69fbbf.png)
