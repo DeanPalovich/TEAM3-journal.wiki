@@ -11,10 +11,14 @@ Configure basic IP addressing and gateway through nmtui
 
 Create two new admin accounts, one named deployer
 
-Utilize yum to install DHCP services
+Utilize yum to install the DHCP services
 
 Configure the DHCP service
 * nano /etc/dhcp/dhcpd.conf
+
+Add a new line below the commented out text
+> subnet 172.16.1.0 netmask 255.255.255.0 {
+
 
 ### DHCP 2
 sudo nano installer00
