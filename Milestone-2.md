@@ -16,11 +16,11 @@ Utilize yum to install the DHCP services
 Configure the DHCP service
 >  nano /etc/dhcp/dhcpd.conf
 
-Add a new line below the commented out text
+Add a new few lines below the commented out text
 
 `subnet 172.16.1.0 netmask 255.255.255.0 {`
 
-`option routers 172.16.1.2;`
+`      option routers 172.16.1.2;`
 
 `option subnet-mask 255.255.255.0;`
 
