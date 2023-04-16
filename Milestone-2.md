@@ -2,7 +2,7 @@
 ***
 # TEAM 3 FINAL WIKI
 ## Documentation:
-### DHCP
+### **DHCP**
 sudo nano installer00
 set Ip 172.16.1.10 /24
 set Ip gateway to 172.16.1.2
