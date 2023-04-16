@@ -35,6 +35,12 @@ Save the changes and quit the config file
 
 Start the DHCP service using the default `systemctl` command and enable it to run on boot
 
+Configure the firewall to intake incoming DHCP requests
+
+`firewall-cmd --add-service=dhcp --permanent`
+
+> Always add the --permanent to allow it to stay after restart
+
 ### DHCP 2
 sudo nano installer00
 set Ip 172.16.1.11 /24
