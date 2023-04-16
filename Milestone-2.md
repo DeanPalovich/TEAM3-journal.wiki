@@ -2,7 +2,8 @@
 ***
 # Documentation:
 ## **DHCP**
-Configure basic IP addressing and gateway through nmtui
+### Config
+Configure basic IP addressing, gateway, etc. through nmtui
 * IP: 172.16.1.10/11
 * DNS Servers: 172.16.1.12,13
 * Gateway: 172.16.1.2
@@ -11,6 +12,7 @@ Configure basic IP addressing and gateway through nmtui
 Create two new admin accounts, one named deployer
 > This is for later use
 
+### DHCP Install and Setup
 Utilize yum to install the DHCP services
 
 Configure the DHCP service
