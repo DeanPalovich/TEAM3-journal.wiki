@@ -1,10 +1,14 @@
 
 ***
 # Documentation:
+## Mgmt1
+### Updates
+Update all DNS records as systems are added and IPs are configured
+
 ## **DHCP**
 ### Config
 Configure basic IP addressing, gateway, etc. through nmtui
-* IP: 172.16.1.10/11
+* IP: 172.16.1.10-11/24
 * DNS Servers: 172.16.1.12,13
 * Gateway: 172.16.1.2
 * Hostname: DHCP1-TEAM3
@@ -47,6 +51,8 @@ For redundancy configure DHCP2 in the same manner, but now that DHCP is working,
 
 ## **MGMT2**
 ### Basic Config
+Start by adding two new admin users, one named deployer
+
 Configuration in Ubuntu is a little different then other OS's
 
 Start by navigating to the file housing the netplan yaml file
@@ -84,8 +90,50 @@ To finish configuration, edit the hostname file to change the systems hostname
 After the change reboot the system to have it take effect
 
 That's it for basic config, now we move on to installing ansible
+
+**BE SURE TO CONFIG UTIL FIRST**
+
 ### Ansible installation and SSH
 
+Install Ansible and its requirements using the apt command
+
+`sudo apt install ansible sshpass python3-paramiko`
+
+Create a new file within /etc/sudoers to allow the deployer user to elevate without a password
+
+`nano /etc/sudoers/team3`
+
+Add the line "deployer   ALL=(ALL)   NOPASSWD: ALL"
+
+Save and exit the file
+
+Create a new RSA key pair to be used between systems for SSH Pub Key Authentication
+
+`ssh-keygen -f deployer_rsa`
+
+Enter an appropriate passphrase when prompted
+
+Utilize `ssh-copy-id` to copy the public key onto the systems needed, in this case DHCP1/2 and util
+
+`ssh-copy-id -i deployer_rsa.pub deployer@util-team3`
+
+After the key is copied onto all the corresponding systems, enable the SSH authentication agent and add time for the agent to authenticate keys
+
+`eval $(ssh-agent)`
+
+`ssh-add -t 10000 deployer_rsa`
+
+After completion all systems with the copied RSA key should allow free (passwordless) access to the systems through SSH
+
+## UTIL
+### Config
+Power on the system and log in
+
+Navigate to `nmtui` and perform basic configuration as normal
+* IP: 172.16.1.15/24
+* DNS Servers: 172.16.1.12,13
+* Gateway: 172.16.1.2
+* Hostname: UTIL-TEAM3
 
 
 ## **WKS1-2**
