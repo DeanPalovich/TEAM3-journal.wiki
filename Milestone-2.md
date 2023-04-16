@@ -7,7 +7,6 @@ sudo nano installer00
 set Ip 172.16.1.10 /24
 set Ip gateway to 172.16.1.2
 set dns servers to 172.16.1.12,172.16.1.13 
-set hostname to dhcp1-team3
 
 
 sudo yum install dhcp
@@ -20,3 +19,4 @@ range
 
 ## Network Diagram:
 
+![TEAM3 Local Network](https://user-images.githubusercontent.com/89813772/232334594-d181adcb-e330-4a4c-803e-52661e69fbbf.png)
