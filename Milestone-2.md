@@ -4,12 +4,13 @@
 ## Documentation:
 ### **DHCP**
 Configure basic IP addressing and gateway through nmtui
-* IP: 172.16.1.10
+* IP: 172.16.1.10/11
 * DNS Servers: 172.16.1.12,13
 * Gateway: 172.16.1.2
 * Hostname: DHCP1-TEAM3
 
 Create two new admin accounts, one named deployer
+> This is for later use
 
 Utilize yum to install the DHCP services
 
@@ -41,7 +42,11 @@ Configure the firewall to intake incoming DHCP requests
 
 > Always add the --permanent to allow it to stay after restart
 
-For redundancy configure DHCP2 in the same manner, but now that DHCP is working, [WKS1-2](https://github.com/DeanPalovich/TEAM3-journal/wiki/Milestone-2#wks1-2) can ran using DHCP
+For redundancy configure DHCP2 in the same manner, but now that DHCP is working, [WKS1-2](https://github.com/DeanPalovich/TEAM3-journal/wiki/Milestone-2#wks1-2) can run using DHCP
+
+### MGMT2
+
+
 
 ### WKS1-2
 Navigate into the workstation
