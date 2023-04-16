@@ -17,7 +17,7 @@ Configure the DHCP service
 
 `nano /etc/dhcp/dhcpd.conf`
 
-Add a new few lines below the commented out text
+Add a few lines detailing the IP range and network information for the service
 
 `subnet 172.16.1.0 netmask 255.255.255.0 {`
 
