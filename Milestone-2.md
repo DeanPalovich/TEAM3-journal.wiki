@@ -46,7 +46,19 @@ For redundancy configure DHCP2 in the same manner, but now that DHCP is working,
 
 ### MGMT2
 
+Configuration in Ubuntu is a little different then other OS's
 
+Start by navigating to the file housing the netplan yaml file
+
+`nano /etc/netplan/"filename.yaml"`
+
+Add the corresponding network information below your network interface
+
+`      dhcp4: no`
+`      addresses: [172.16.1.151/24]`
+`      gateway4: 172.16.1.2`
+`      nameservers:`
+`        addresses: [172.16.1.12, 172.16.1.13]`
 
 ### WKS1-2
 Navigate into the workstation
