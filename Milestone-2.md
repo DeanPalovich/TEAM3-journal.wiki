@@ -139,6 +139,30 @@ Navigate to `nmtui` and perform basic configuration as normal
 
 Restart the system to apply changes and then add two new sudo users, one named deployer
 
+### Joining Domain
+
+To join UTIL to the domain I installed and utilized realm
+
+To install realm, use yum and install realmd along with its dependencies
+
+`sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+After successful installation, you can use the `realm join` command to join the system to a domain
+
+`sudo realm join team3.local`
+
+I also needed to edit an sssd config to allow AD users to login to the system 
+
+Use `nano` on the file `/etc/sssd/sssd.conf` and add the following lines:
+
+`override_homedir = /home/%d/%u`
+
+`default_shell = /bin/bash`
+
+After that close and save the file then restart the service with `systemctl`
+
+This should successfully join the UTIL system to the domain
+
 ## **WKS1-2**
 ### DHCP Configuration
 Navigate into the workstation
