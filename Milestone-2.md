@@ -14,6 +14,7 @@ Create two new admin accounts, one named deployer
 Utilize yum to install the DHCP services
 
 Configure the DHCP service
+
 `nano /etc/dhcp/dhcpd.conf`
 
 Add a new few lines below the commented out text
