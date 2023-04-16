@@ -1,8 +1,7 @@
 
 ***
-# TEAM 3 FINAL WIKI
-## Documentation:
-### **DHCP**
+# Documentation:
+## **DHCP**
 Configure basic IP addressing and gateway through nmtui
 * IP: 172.16.1.10/11
 * DNS Servers: 172.16.1.12,13
@@ -44,8 +43,8 @@ Configure the firewall to intake incoming DHCP requests
 
 For redundancy configure DHCP2 in the same manner, but now that DHCP is working, [WKS1-2](https://github.com/DeanPalovich/TEAM3-journal/wiki/Milestone-2#wks1-2) can run using DHCP
 
-### MGMT2
-
+## **MGMT2**
+### Basic Config
 Configuration in Ubuntu is a little different then other OS's
 
 Start by navigating to the file housing the netplan yaml file
@@ -64,7 +63,31 @@ Add the corresponding network information below your network interface
 
 `        addresses: [172.16.1.12, 172.16.1.13]`
 
-### WKS1-2
+After the network information is input into the file save and exit
+
+Run `netplan apply` to update the network information on the system
+
+Now after we also had to navigate to the systemd-resolved file to configure DNS resolution
+
+`nano /etc/systemd/resolved.conf`
+
+Add the networks current DNS address and secondary DNS address to the respective "DNS" and "FallbackDNS" lines
+
+Close and save the file, then restart the systemd-resolved service
+
+To finish configuration, edit the hostname file to change the systems hostname
+
+`nano /etc/hostname`
+
+After the change reboot the system to have it take effect
+
+That's it for basic config, now we move on to installing ansible
+### Ansible installation and SSH
+
+
+
+## **WKS1-2**
+### DHCP Configuration
 Navigate into the workstation
 
 Head to the ethernet adapter options and click properties
