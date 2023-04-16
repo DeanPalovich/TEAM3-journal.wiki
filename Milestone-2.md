@@ -12,6 +12,7 @@ Configure basic IP addressing, gateway, etc. through nmtui
 * DNS Servers: 172.16.1.12,13
 * Gateway: 172.16.1.2
 * Hostname: DHCP1-TEAM3
+* Search Domain: team3.local
 
 Create two new admin accounts, one named deployer
 > This is for later use
@@ -134,7 +135,9 @@ Navigate to `nmtui` and perform basic configuration as normal
 * DNS Servers: 172.16.1.12,13
 * Gateway: 172.16.1.2
 * Hostname: UTIL-TEAM3
+* Search Domain: team3.local
 
+Restart the system to apply changes and then add two new sudo users, one named deployer
 
 ## **WKS1-2**
 ### DHCP Configuration
