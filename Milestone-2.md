@@ -92,7 +92,7 @@ After the change reboot the system to have it take effect
 
 That's it for basic config, now we move on to installing ansible
 
-**BE SURE TO CONFIG UTIL FIRST**
+*******BE SURE TO CONFIG UTIL FIRST*******
 
 ### Ansible installation and SSH
 
