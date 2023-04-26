@@ -38,3 +38,21 @@ Alternate DNS 172.16.1.13
 
 # WKS2 Configuration
 ## Milestone 1
+
+Once domain is established
+
+Go into ethernet settings and change ipv4 network address to 172.16.1.101
+
+Subnet mask to 255.255.255.0
+
+Gateway to 172.16.1.2
+
+preferred DNS server: 172.16.1.12
+
+Connect to control panel and select System settings
+
+Change hostname and enter domain name
+
+Add Alternate DNS 172.16.1.13
+
+IF PROBLEMS WITH INTERCONNECTIVITY PERSIST, DISABLE WINDOWS FIREWALL FOR WINDOWS MACHINES
