@@ -49,3 +49,11 @@ For redundancy configure DHCP2 in the same manner, but now that DHCP is working,
 ## Milestone 1
 N/A
 ## Milestone 2
+Configure basic IP addressing, gateway, etc. through nmtui
+* IP: 172.16.1.10-11/24
+* DNS Servers: 172.16.1.12,13
+* Gateway: 172.16.1.2
+* Hostname: DHCP1-TEAM3
+* Search Domain: team3.local
+
+**Follow similar config as above, changing addresses where necessary**
