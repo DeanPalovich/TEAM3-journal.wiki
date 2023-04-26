@@ -35,3 +35,17 @@ Add a named domain admin account and a named domain account through Users and Co
 Add -adm to the Domain Admins group
 
 Create a reverse lookup zone within DNS manager for the 172.16.1 network
+
+### **AFTER CONFIGURING DC2**
+
+Connect dc2 to mgmt server list.
+
+“Manage as…”
+
+Change dc2 features and roles for domain server privilege (copy the same features and/or roles as the initial DC)
+
+After features are installed elevate DC2 to a Domain Controller
+
+Input necessary domain information
+
+Once completed DC2 is now a second domain controller for team3.local
