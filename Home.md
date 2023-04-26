@@ -2,5 +2,12 @@
 ## Final documentation 
 * FW1-TEAM3
 * WKS1/2-TEAM3
+* MGMT1-TEAM3
+* DC1/2-TEAM3
+* DHCP1/2-TEAM3
+* DFS1/2-TEAM3
+* Util-TEAM3
+* MGMT2-TEAM3
+* docker-TEAM3
 ## RVTM
 * [RVTM Table](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM)
