@@ -4,7 +4,7 @@
 
 ### **FW:**
 
-Select interface 2 
+Select option 2
 
 Wan IP address: 10.0.17.111/24
 
