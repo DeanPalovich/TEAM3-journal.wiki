@@ -1,6 +1,6 @@
 # Welcome to the TEAM3-journal wiki!
 ## Final documentation 
-* FW1-TEAM3
+* [FW1-TEAM3](https://github.com/DeanPalovich/TEAM3-journal/wiki/FW1-TEAM3)
 * WKS1/2-TEAM3
 * MGMT1-TEAM3
 * [DC1/2-TEAM3](https://github.com/DeanPalovich/TEAM3-journal/wiki/DC1-and-2-TEAM3)
