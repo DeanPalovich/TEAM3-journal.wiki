@@ -1,4 +1,3 @@
-# Network Diagrams
 ## Milestone 1
 
 ## Milestone 2
