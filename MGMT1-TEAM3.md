@@ -49,3 +49,8 @@ After features are installed elevate DC2 to a Domain Controller
 Input necessary domain information
 
 Once completed DC2 is now a second domain controller for team3.local
+
+
+## Milestone 2
+
+Update all DNS records as systems are added and IPs are configured
