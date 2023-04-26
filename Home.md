@@ -11,3 +11,4 @@
 * [docker-TEAM3](https://github.com/DeanPalovich/TEAM3-journal/wiki/docker-TEAM3)
 ## RVTM
 * [RVTM Table](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM)
+### Order of Configuration and Deployment
