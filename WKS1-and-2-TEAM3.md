@@ -36,6 +36,18 @@ Change preferred DNS server: 172.16.1.12
 
 Alternate DNS 172.16.1.13
 
+
+## Milestone 2
+### DHCP Configuration
+Navigate into the workstation
+
+Head to the ethernet adapter options and click properties
+
+Locate IPv4 and change the IPs and DNS to utilize DHCP to get appropriate addressing
+
+Verify by checking `ipconfig /all` to see the DHCP server IP and new address
+
+
 # WKS2 Configuration
 ## Milestone 1
 
