@@ -26,7 +26,7 @@ Do the same for DFS2
 
 You should now be able to access both DFS server shares on the workstations
 
-Head over to MGMT1 to configure the namespace to pull both shares onto one folder within the domain
+Head over to MGMT1 to [configure the namespace](https://github.com/DeanPalovich/TEAM3-journal/wiki/MGMT1-TEAM3#create-dfs-namespace) to pull both shares onto one folder within the domain
 
 # DFS2 Configuration
 ## Milestone 1
