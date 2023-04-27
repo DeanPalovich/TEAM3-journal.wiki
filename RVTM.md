@@ -19,7 +19,7 @@
 # Tests
 ## Test 1: Connectivity Testing
 This test is to test network connectivity within and outside the network
-* Log-on to wks1 and open command prompt
+* Log-on to WKS1 and open command prompt
 * Utilize the ping and tracert commands to test connection
 
 `ping 172.16.1.2`
@@ -38,9 +38,9 @@ These commands will show the networks ability to communicate within and outside 
 
 ## Test 2: Redundant AD 
 
-* Log-in to wks1
+* Log-in to WKS1
 * Open Powershell
-* Dictate which DC is being used by wks1
+* Dictate which DC is being used by WKS1
 > Run `Write-Host $env:LOGONSERVER`
 * Power down the specified DC
 * Reboot
@@ -52,7 +52,7 @@ These commands will show the networks ability to communicate within and outside 
 After powering down the first DC, name resolution and AD user logon should persist, as well as the logon server should change
 
 ## Test 3: DHCP Redundancy 
-* Log-in to wks1
+* Log-in to WKS1
 * Open Powershell
 * Run `ipconfig /all` to verify DHCP use
 ![Capture7](https://user-images.githubusercontent.com/89813772/234975301-49ffeb0a-985b-4bb7-ab99-f961b4f71e79.PNG)
@@ -117,8 +117,49 @@ We utilized ansible to install Nginx on this server
 ![Capture16](https://user-images.githubusercontent.com/89813772/234984727-b0416177-e9d9-4e25-bb89-cff706f4d890.PNG)
 
 ## Test 8: Docker Application
+* Log-in to docker and navigate to the docker directory
+* Verify the yaml file used to install the wiki
 
+![Capture18](https://user-images.githubusercontent.com/89813772/234985648-5522bd6c-4fbc-4e90-8e86-500b95976bcc.PNG)
+
+* Navigate to a WKS
+* Go to a browser and query for dockers IP address
+
+![Capture17](https://user-images.githubusercontent.com/89813772/234985631-29125c3a-4301-4c83-ba41-9d04bae4a8a7.PNG)
+
+It should successfully display the default wiki page, verifying installation.
 ## Test 9: Group Policy Creation
+* Navigate to Group Policy Manager in MGMT1
+* Verify OU hierarchy as well as policy objects
+
+### Remote Desktop GPO
+* Navigate to WKS1
+* Open to the settings
+* Navigate to Remote Desktop setting
+* Should be set to On with no ability to change it
+
+![Capture19](https://user-images.githubusercontent.com/89813772/234987274-76d41a84-264f-4a47-aa03-e24c0ac97082.PNG)
+
+* Open RDP
+* Attempt a session to WKS2
+
+![Capture20](https://user-images.githubusercontent.com/89813772/234987306-e7506623-fb3b-4a40-9a2c-f582cb6e931a.PNG)
+
+### Wallpaper GPO
+N/A
+
+### File Redirect GPO
+This GPO was meant to move the users profile and home directory onto a DFS share
+* Log-in to WKS1 as one of the accounts specified in the scope of the GPO
+* After logging in navigate to file explorer
+* You should see a new Network Location to signify the new storage location
+
+![Capture21](https://user-images.githubusercontent.com/89813772/234989668-0d9b1a79-f52e-4d73-b66d-bc6630680798.PNG)
+
+* Navigate to a command prompt
+* The users home directory should be the drive you specified to give to the file share in the GPO options
+
+![Capture22](https://user-images.githubusercontent.com/89813772/234989692-043c19a7-3e4a-44fc-b984-f60313afb945.PNG)
 
 ## Test 10: Ansible Playbooks
 
