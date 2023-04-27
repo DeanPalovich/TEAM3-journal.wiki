@@ -24,6 +24,8 @@ Go into shares and create a new share for DFS1 and DFS2
 
 You should now be able to access both DFS server shares on the workstations
 
+Head over to MGMT1 to configure the namespace to pull both shares onto one folder within the domain
+
 # DFS2 Configuration
 ## Milestone 1
 N/A
