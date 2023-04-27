@@ -12,7 +12,7 @@
 ## RVTM
 * [RVTM Table](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM)
 ### Order of Configuration and Deployment
-**Finish milestones/headers in order**
+**Finish milestones in order**
 * [FW1-TEAM3](https://github.com/DeanPalovich/TEAM3-journal/wiki/FW1-TEAM3)
 * [MGMT1-TEAM3](https://github.com/DeanPalovich/TEAM3-journal/wiki/MGMT1-TEAM3)
 * [DC1/2-TEAM3](https://github.com/DeanPalovich/TEAM3-journal/wiki/DC1-and-2-TEAM3)
