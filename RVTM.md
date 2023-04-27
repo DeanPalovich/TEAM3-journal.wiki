@@ -42,7 +42,7 @@ These commands will show the networks ability to communicate within and outside 
 
 ## Test 5: Ansible Application Deployment
 
-## Test 6: 
+## Test 6: AD Infrastructure 
 
 ## Test 7:
 
