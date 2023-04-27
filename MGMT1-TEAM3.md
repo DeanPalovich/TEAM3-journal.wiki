@@ -100,6 +100,13 @@ Once arranged, go into GPO Manager via the tools in MGMT1
 
 Create and tie the GPO's to their necessary OUs
 
+**Policies I enforced:**
+* Wallpaper GPO:
+1. 
+* DFSShare GPO:
+1. Set user home folder
+1. Set roaming profile path for all users logging into this computer
+
 
 
 
