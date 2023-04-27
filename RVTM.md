@@ -36,6 +36,12 @@ These commands will show the networks ability to communicate within and outside 
 
 ## Test 2: Redundant AD 
 
+* Log-in to wks1
+* Open Powershell
+* Dictate which DC is being used by wks1
+>  Run `Write-Host $env:LOGONSERVER`
+
+
 ## Test 3: DHCP Redundancy 
 
 ## Test 4: Ansible Interconnection
@@ -50,6 +56,6 @@ These commands will show the networks ability to communicate within and outside 
 
 ## Test 9: Group Policy Creation
 
-## Test 10:
+## Test 10: Ansible Playbooks
 
 
