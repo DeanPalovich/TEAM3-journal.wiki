@@ -40,9 +40,9 @@ These commands will show the networks ability to communicate within and outside 
 
 ## Test 4: Ansible Interconnection
 
-## Test 5: 
+## Test 5: Ansible Application Deployment
 
-## Test 6:
+## Test 6: 
 
 ## Test 7:
 
