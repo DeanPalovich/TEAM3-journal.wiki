@@ -81,6 +81,14 @@ IPConfig should now show the second DHCP server and give the system another new 
 ![Capture10](https://user-images.githubusercontent.com/89813772/234979121-24e01867-80d6-4f96-8ab0-d53662fd0c3a.PNG)
 
 ## Test 5: Ansible Application Deployment
+We utilized ansible to install Nginx on this server
+* Navigate into MGMT2 as "deployer"
+* Access the ansible directory
+* Verify the playbook to install Nginx is correct
+![Capture11](https://user-images.githubusercontent.com/89813772/234979898-b8927abd-1761-4e9d-9838-a6d3d1640dc5.PNG)
+* After verifying the playbook, navigate to Util and log-in
+* Run `systemctl status` to verify Nginx is running correctly
+![Capture12](https://user-images.githubusercontent.com/89813772/234980285-370e6075-f838-4ebe-8ad3-f0ad28a7b0b5.PNG)
 
 ## Test 6: AD Infrastructure 
 
