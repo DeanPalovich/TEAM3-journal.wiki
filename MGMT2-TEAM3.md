@@ -129,10 +129,10 @@ add the following information in the file
          -geerlingguy.nginx 
 
          tasks:
-         -name: Install Nginx package
-          yum:
-            name: nginx
-            state: present
+         - name: Install Nginx package
+           yum:
+             name: nginx
+             state: present
 
 Now run the following command to run the playbook
 
@@ -156,11 +156,11 @@ add the following information in the file
          become: true
          
          tasks:
-         -name: Install Nginx package
-          user:
-            name: dan
-            home: /home/dan
-            password: "{{ 'SYS265" | password_hash('sha512') }}"
+         - name: Install Nginx package
+           user:
+             name: dan
+             home: /home/dan
+             password: "{{ 'SYS265" | password_hash('sha512') }}"
 
 Now run the following command to run the playbook
 
@@ -168,6 +168,39 @@ Now run the following command to run the playbook
 
 Now dan will be on Util-team3 
 
+-----------------------------------------------
 
+To install a Apt playbook command for Nginx
 
+You need to install the role through Ansible Galaxy
+
+       ansible-galaxy install geerlingguy.nginx -p roles/
+
+Next make a playbook yml for Nginx 
+
+       Nano Apache2.yml
+
+add the following information in the file
+
+       ---
+       - name: Install Apache2 package util-team3
+         hosts: util-team3
+         become: true
+         roles: 
+         -geerlingguy.nginx 
+
+         tasks:
+         - name: update package cache
+          apt:
+            update_cache: yes
+         - name: Install Apache2 package
+           apt: 
+             name: apach2
+             state: present
+
+Now run the following command to run the playbook
+
+       ansible-playbook -i inventory.txt Apache2.yml
+
+Now Nginx will be on Util-team3 
        
