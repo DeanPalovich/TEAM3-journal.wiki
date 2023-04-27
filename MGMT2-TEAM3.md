@@ -109,4 +109,31 @@ You can also check their Ids by
        ansible all -a id -i inventory.txt
 
 
+To install a yum playbook command for Nginx
+
+You need to install the role through Ansible Galaxy
+
+       ansible-galaxy install geerlingguy.nginx
+
+Next make a playbook yml for Nginx 
+
+       Nano Nginx.yml
+
+add the following information in the file
+
+       ---
+       - name: Install Nginx package util-team3
+         hosts: util-team3
+         become: true
+         roles: 
+         -geerlingguy.nginx 
+
+         tasks:
+         -name: Install Nginx package
+          yum:
+            name: nginx
+            state: present
+
+
+
        
