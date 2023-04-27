@@ -103,12 +103,12 @@ Create and tie the GPO's to their necessary OUs
 
 **Policies I enforced:**
 * Wallpaper GPO:
-1. Desktop Wallpaper
+  1. Desktop Wallpaper
 * DFSShare GPO:
-1. Set user home folder
-1. Set roaming profile path for all users logging into this computer
+  1. Set user home folder
+  1. Set roaming profile path for all users logging into this computer
 * Remote Access GPO:
-1. Allow users to connect remotely by using Remote Desktop Services
+  1. Allow users to connect remotely by using Remote Desktop Services
 
 Once all the GPO's are tied to their respective OU's, as well as the users and computers needed are present in said OU's, the GPO's should successfully be enforced
 
