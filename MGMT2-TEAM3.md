@@ -170,7 +170,7 @@ Now dan will be on Util-team3
 
 -----------------------------------------------
 
-To install a Apt playbook command for Nginx
+To install a Apt playbook command for Apache
 
 You need to install the role through Ansible Galaxy
 
@@ -203,4 +203,34 @@ Now run the following command to run the playbook
        ansible-playbook Apache2.yml
 
 Now Apache will be on mgmt2
-       
+
+-----------------------------------------------
+
+To add a windows domain user with ansible playbook 
+
+Next make a playbook yml for add user 
+
+       Nano windows-add-user.yml
+
+add the following information in the file
+
+       ---
+       - name: Add user dan windows domain user
+         hosts: mgmt1-team3
+         become: true
+         
+         tasks:
+         - name: Create the user
+           win_user:
+              name: dan
+              password: "{{ 'SYS265" | win_bcrypt }}"
+              groups:
+                - Users
+                - Administrators
+              state: present
+
+Now run the following command to run the playbook
+
+       ansible-playbook -i inventory.txt windows-add-user.yml
+
+Now dan will be a windows admin user
