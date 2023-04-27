@@ -69,6 +69,24 @@ Install the following tools to MGMT1
 
 Go into DFS Management
 
+Create a new Namespace
+
+Configure the namespace to be a domain-based namespace
+
+Make the path to C:\DFSRoots\*name*
+
+Create a folder to store replicated data from DFS1 and DFS2
+
+Add DFS1/2 as folder targets to the new folder
+
+Create a replication group to sync them
+
+Add the DFS servers to the replication group
+
+After creation the shares should be able to be accessed by domain WKS'
+
+
+
 
 
 
