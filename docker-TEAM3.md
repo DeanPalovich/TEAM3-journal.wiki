@@ -65,3 +65,23 @@ The output should be similar to the following, showing that the service is activ
            CGroup: /system.slice/docker.service
                    └─24321 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
 
+
+Make a docker-compose.yml by 
+
+       nano docker-compose.yml
+
+Then add these details in the container
+
+       version: '3.2'
+       services:
+         web:
+           image: mediawiki
+           ports:
+             - 80:80
+           volumes:
+             # - ./LocalSettings.php:/var/www/html/LocalSettings.php
+             - database:/var/www/data
+             - images:/var/www/html/images
+        volumes:
+            database:
+            images:
