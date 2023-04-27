@@ -162,8 +162,21 @@ This GPO was meant to move the users profile and home directory onto a DFS share
 ![Capture22](https://user-images.githubusercontent.com/89813772/234989692-043c19a7-3e4a-44fc-b984-f60313afb945.PNG)
 
 ## Test 10: Ansible Playbooks
-(In our project we were only able to finish two of the four total ansible requirements)
-### Ansible yum install
-> Refer to Util application test
+### Added new Linux user via Ansible
+* Navigate to MGMT2 and log-in as "deployer"
+* Verify the playbook to add a user is created, we made a user named dan
 
+![Capture23](https://user-images.githubusercontent.com/89813772/234991629-1b436995-f014-4a86-a26e-a62d9c099c22.PNG)
+
+* Navigate to the system the user was added to (ours was Util)
+* Log-in as the user and verify he was created along with his home directory
+
+![Capture24](https://user-images.githubusercontent.com/89813772/234991642-16818c24-05d6-4d2b-ac15-8b14c21679fb.PNG)
+
+### Install apt package with Ansible
+* Navigate to MGMT2, where we installed the application
+* Log-in as any user
+* Use `systemctl status` to verify the service installed is running
+
+![Capture25](https://user-images.githubusercontent.com/89813772/234992229-4d83f826-b5cc-4fc0-a4d5-8eb008321ffe.PNG)
 
