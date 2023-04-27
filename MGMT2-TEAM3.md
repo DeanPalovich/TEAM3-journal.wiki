@@ -140,6 +140,34 @@ Now run the following command to run the playbook
 
 Now Nginx will be on Util-team3 
 
+-----------------------------------------------
+
+To add a local user with ansible playbook 
+
+Next make a playbook yml for add user 
+
+       Nano add-user.yml
+
+add the following information in the file
+
+       ---
+       - name: Add user dan
+         hosts: util-team3
+         become: true
+         
+         tasks:
+         -name: Install Nginx package
+          user:
+            name: dan
+            home: /home/dan
+            password: "{{ 'SYS265" | password_hash('sha512') }}"
+
+Now run the following command to run the playbook
+
+       ansible-playbook -i inventory.txt add-user.yml
+
+Now dan will be on Util-team3 
+
 
 
        
