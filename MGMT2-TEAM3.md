@@ -113,7 +113,7 @@ To install a yum playbook command for Nginx
 
 You need to install the role through Ansible Galaxy
 
-       ansible-galaxy install geerlingguy.nginx
+       ansible-galaxy install geerlingguy.nginx -p roles/
 
 Next make a playbook yml for Nginx 
 
@@ -133,6 +133,12 @@ add the following information in the file
           yum:
             name: nginx
             state: present
+
+Now run the following command to run the playbook
+
+       ansible-playbook -i inventory.txt Nginx.yml
+
+Now Nginx will be on Util-team3 
 
 
 
