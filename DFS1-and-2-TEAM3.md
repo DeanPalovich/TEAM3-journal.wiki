@@ -15,11 +15,15 @@ Perform basic IP and name config with `sconfig` **(Config DFS2 as well after)**
 
 After config go into MGMT1
 
+Install the File Server role to DFS1 and DFS2
+
 Enter Computer Management via DFS1 on the Server Manager
 
-Go into shares and create a new share
+Go into shares and create a new share for DFS1 and DFS2
+> Make sure to give everyone read access
 
-Install the File Server role to DFS1
+You should now be able to access both DFS server shares on the workstations
+
 # DFS2 Configuration
 ## Milestone 1
 N/A
