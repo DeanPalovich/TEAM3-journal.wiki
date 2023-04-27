@@ -22,9 +22,13 @@ This test is to test network connectivity within and outside the network
 * Log-on to wks1 and open command prompt
 * Utilize the ping and tracert commands to test connection
 `ping 172.16.1.2`
+
 `ping dc1-team3
+
 `tracert dc2-team3`
+
 `ping www.google.com`
+
 These commands will show the networks ability to communicate within and outside the network, by both address and name
 
 
