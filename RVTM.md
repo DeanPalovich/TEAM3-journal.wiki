@@ -2,18 +2,18 @@
 | ----------- | ----------- | ---- |
 | 1 | Redundant AD infrastructure using DC1 + DC2. One should be able to turn off DC1 or DC2, and still be able to manage AD and login via W1 + W2 + MGMT1 | [1](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-1-connectivity-testing), [2](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-2-redundant-ad) |
 | 1.1 |Derived - Connectivity testing for milestone 1. W1, W2, and MGMT1 should be able to get to internet resources via fw1 by name and IP Address  | [1](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-1-connectivity-testing) |
-| 2 | DHCP1 and DHCP2 should provide DHCP services to the LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release nd /renew from W1 and W2 | 3 |
-| 3 | MGMT2 will be an Ansible controller system that can control your entire domain except for Windows workstations. This should be able to run interactive commands with all these systems. | 4 |
-| 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application name [insert a name for later] using the Ansible playbook| 5 |
-| 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems. | 6 |
-| 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | 7 |
-| 7 | Install docker and a wiki/application of your choice on docker. | 8 |
-| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | 9 |
+| 2 | DHCP1 and DHCP2 should provide DHCP services to the LAN. They should also be redundant. Turn off DHCP1 or 2 and ipconfig/release nd /renew from W1 and W2 | [3](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-3-dhcp-redundancy) |
+| 3 | MGMT2 will be an Ansible controller system that can control your entire domain except for Windows workstations. This should be able to run interactive commands with all these systems. | [4](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-4-ansible-interconnection) |
+| 4 | Util will be a system that you can provision with a new application via MGMT2 and Ansible. It can also be used to assist in meeting other requirements. Deploy an application name [insert a name for later] using the Ansible playbook| [5](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-5-ansible-application-deployment) |
+| 5 | MGMT1, DC1, DC2, DFS1, DFS2 and your workstations represent your Active Directory Infrastructure.  Your domain should be your groupname.local.  Join all Windows systems to the domain and at least one of your Linux systems. | [6](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-6-ad-infrastructure) |
+| 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [7](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-7-linux-admins-creation-and-deployment) |
+| 7 | Install docker and a wiki/application of your choice on docker. | [8](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-8-docker-application) |
+| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [9](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-9-group-policy-creation) |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | NA |
-| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | 9 |
-| 11 | Use Ansible to install an apt-package. | 10 |
-| 12 | Use Ansible to install a yum package. | 10 |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | 10 |
+| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [9](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-9-group-policy-creation) |
+| 11 | Use Ansible to install an apt-package. | [10](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-10-ansible-playbooks) |
+| 12 | Use Ansible to install a yum package. | [10](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-10-ansible-playbooks) |
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [10](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM#test-10-ansible-playbooks) |
 | 14 | Use Ansible to add a new Windows domain user. | NA |
 
 # Tests
