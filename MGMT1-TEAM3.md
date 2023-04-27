@@ -54,3 +54,6 @@ Once completed DC2 is now a second domain controller for team3.local
 ## Milestone 2
 
 Update all DNS records as systems are added and IPs are configured
+
+
+## Final Milestone
