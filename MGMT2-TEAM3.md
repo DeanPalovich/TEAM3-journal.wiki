@@ -176,7 +176,7 @@ You need to install the role through Ansible Galaxy
 
        ansible-galaxy install geerlingguy.apache -p roles/
 
-Next make a playbook yml for Nginx 
+Next make a playbook yml for Apache 
 
        Nano Apache2.yml
 
