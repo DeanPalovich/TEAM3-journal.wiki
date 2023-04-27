@@ -21,6 +21,7 @@
 This test is to test network connectivity within and outside the network
 * Log-on to wks1 and open command prompt
 * Utilize the ping and tracert commands to test connection
+
 `ping 172.16.1.2`
 
 `ping dc1-team3
