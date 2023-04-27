@@ -162,5 +162,8 @@ This GPO was meant to move the users profile and home directory onto a DFS share
 ![Capture22](https://user-images.githubusercontent.com/89813772/234989692-043c19a7-3e4a-44fc-b984-f60313afb945.PNG)
 
 ## Test 10: Ansible Playbooks
+(In our project we were only able to finish two of the four total ansible requirements)
+### Ansible yum install
+> Refer to Util application test
 
 
