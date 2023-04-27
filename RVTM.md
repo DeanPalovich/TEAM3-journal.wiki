@@ -24,7 +24,7 @@ This test is to test network connectivity within and outside the network
 
 `ping 172.16.1.2`
 
-`ping dc1-team3
+`ping dc1-team3`
 
 `tracert dc2-team3`
 
