@@ -19,8 +19,10 @@ Install the File Server role to DFS1 and DFS2
 
 Enter Computer Management via DFS1 on the Server Manager
 
-Go into shares and create a new share for DFS1 and DFS2
+Go into shares and create a new share for DFS1
 > Make sure to give everyone read access
+
+Do the same for DFS2
 
 You should now be able to access both DFS server shares on the workstations
 
