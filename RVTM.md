@@ -63,6 +63,22 @@ IPConfig should now show the second DHCP server and give the system another new 
 ![Capture8](https://user-images.githubusercontent.com/89813772/234975763-faaaa824-f272-4ff3-a67e-596fce57d7d0.PNG)
 
 ## Test 4: Ansible Interconnection
+* Log-in to the Ansible Controller (MGMT2)
+* Sign in as the "deployer" account
+* Navigate to the ansible directory
+* Verify the contents of the inventory file where the hosts are stored
+
+**EX:**
+![Capture9](https://user-images.githubusercontent.com/89813772/234978394-9baee8b0-7e5a-44a2-b4e8-17030d57df8f.PNG)
+
+* Remain in the ansible directory
+* Use the ansible command to run commands on the system via the inventory file
+
+`ansible all -m ping -i inventory.txt`
+`ansible all -a id -i inventory.txt`
+
+* Make sure all connections are green
+![Capture10](https://user-images.githubusercontent.com/89813772/234979121-24e01867-80d6-4f96-8ab0-d53662fd0c3a.PNG)
 
 ## Test 5: Ansible Application Deployment
 
