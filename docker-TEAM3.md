@@ -3,6 +3,9 @@
 N/A
 
 ## Milestone 2
+N/A
+
+## Final Milestone
 Start by navigating to the file housing the netplan yaml file
 
 nano /etc/netplan/"filename.yaml"
