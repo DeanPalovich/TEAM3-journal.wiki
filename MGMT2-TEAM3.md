@@ -195,7 +195,7 @@ add the following information in the file
             update_cache: yes
          - name: Install Apache2 package
            apt: 
-             name: apach2
+             name: apache2
              state: present
 
 Now run the following command to run the playbook
