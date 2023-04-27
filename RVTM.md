@@ -48,6 +48,8 @@ These commands will show the networks ability to communicate within and outside 
 
 ## Test 8: Docker Application
 
-## Test 9: 
+## Test 9: Group Policy Creation
+
+## Test 10:
 
 
