@@ -126,7 +126,7 @@ add the following information in the file
          hosts: util-team3
          become: true
          roles: 
-         -geerlingguy.nginx 
+         - geerlingguy.nginx 
 
          tasks:
          - name: Install Nginx package
@@ -174,7 +174,7 @@ To install a Apt playbook command for Nginx
 
 You need to install the role through Ansible Galaxy
 
-       ansible-galaxy install geerlingguy.nginx -p roles/
+       ansible-galaxy install geerlingguy.apache -p roles/
 
 Next make a playbook yml for Nginx 
 
@@ -187,7 +187,7 @@ add the following information in the file
          hosts: util-team3
          become: true
          roles: 
-         -geerlingguy.nginx 
+         - geerlingguy.apache 
 
          tasks:
          - name: update package cache
