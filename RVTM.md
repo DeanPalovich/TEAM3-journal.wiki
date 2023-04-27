@@ -33,6 +33,8 @@ This test is to test network connectivity within and outside the network
 These commands will show the networks ability to communicate within and outside the network, by both address and name
 
 **Expected Results**
+![Capture](https://user-images.githubusercontent.com/89813772/234973890-c274bd6a-4db0-467c-ac26-d9a49773709d.PNG)
+![Capture2](https://user-images.githubusercontent.com/89813772/234973908-10d96990-17a5-4ffa-b64a-9186e96ec31d.PNG)
 
 ## Test 2: Redundant AD 
 
