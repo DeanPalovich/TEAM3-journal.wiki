@@ -52,7 +52,15 @@ These commands will show the networks ability to communicate within and outside 
 After powering down the first DC, name resolution and AD user logon should persist, as well as the logon server should change
 
 ## Test 3: DHCP Redundancy 
+* Log-in to wks1
+* Open Powershell
+* Run `ipconfig /all` to verify DHCP use
+![Capture7](https://user-images.githubusercontent.com/89813772/234975301-49ffeb0a-985b-4bb7-ab99-f961b4f71e79.PNG)
+* Power down the specified server
+* Release and renew the DHCP lease
 
+IPConfig should now show the second DHCP server and give the system another new address despite the original server being down.
+![Capture8](https://user-images.githubusercontent.com/89813772/234975763-faaaa824-f272-4ff3-a67e-596fce57d7d0.PNG)
 
 ## Test 4: Ansible Interconnection
 
