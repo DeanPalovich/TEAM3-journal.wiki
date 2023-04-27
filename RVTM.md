@@ -32,4 +32,6 @@ This test is to test network connectivity within and outside the network
 
 These commands will show the networks ability to communicate within and outside the network, by both address and name
 
+**Expected Results**
+
 
