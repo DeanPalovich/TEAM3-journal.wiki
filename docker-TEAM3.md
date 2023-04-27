@@ -70,7 +70,7 @@ Make a docker-compose.yml by
 
        nano docker-compose.yml
 
-Then add these details in the container
+Then add these details to the container
 
        version: '3.2'
        services:
@@ -85,3 +85,19 @@ Then add these details in the container
         volumes:
             database:
             images:
+
+Next run the docker compose command by:
+
+       sudo docker-compose up -d
+
+Navigate to your site now by 
+
+        http://172.16.1.151:80
+
+Setup your wiki settings on the GUI
+Transfer your localsettings folder with 
+
+       scp ./LocalSettings.php:/var/www/html/LocalSettings.php
+
+Uncomment in the compose doc
+Now you have media wiki set up
