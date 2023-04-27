@@ -160,7 +160,7 @@ add the following information in the file
            user:
              name: dan
              home: /home/dan
-             password: "{{ 'SYS265" | password_hash('sha512') }}"
+             password: "{{ 'SYS265' | password_hash('sha512') }}"
 
 Now run the following command to run the playbook
 
@@ -223,7 +223,7 @@ add the following information in the file
          - name: Create the user
            win_user:
               name: dan
-              password: "{{ 'SYS265" | win_bcrypt }}"
+              password: "{{ 'SYS265' | win_bcrypt }}"
               groups:
                 - Users
                 - Administrators
