@@ -34,9 +34,9 @@ These commands will show the networks ability to communicate within and outside 
 
 **Expected Results**
 
-## Test 2:
+## Test 2: Redundant AD 
 
-## Test 3:
+## Test 3: DHCP Redundancy 
 
 ## Test 4:
 
