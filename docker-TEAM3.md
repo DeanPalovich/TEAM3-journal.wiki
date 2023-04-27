@@ -14,11 +14,15 @@ Add the corresponding network information below your network interface
 
       dhcp4: no
 
+
       addresses: [172.16.1.151/24]
+
 
       gateway4: 172.16.1.2
 
+
       nameservers:
+
 
         addresses: [172.16.1.12, 172.16.1.13]
 
@@ -98,9 +102,11 @@ Navigate to your site now by
         http://172.16.1.151:80
 
 Setup your wiki settings on the GUI
+
 Transfer your localsettings folder with 
 
        scp ./LocalSettings.php:/var/www/html/LocalSettings.php
 
 Uncomment in the compose doc
+
 Now you have media wiki set up
