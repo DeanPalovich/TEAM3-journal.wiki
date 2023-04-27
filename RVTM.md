@@ -46,9 +46,10 @@ These commands will show the networks ability to communicate within and outside 
 **Expected Results**
 ![Capture5](https://user-images.githubusercontent.com/89813772/234973273-bf6b4d21-302d-4989-b4a5-f5e3be606f22.PNG)
 
-After powering down the first DC, name resolution 
+After powering down the first DC, name resolution and AD user logon should persist, as well as the logon server should change
 
 ## Test 3: DHCP Redundancy 
+
 
 ## Test 4: Ansible Interconnection
 
