@@ -6,7 +6,7 @@ N/A
 ## Final Milestone
 Log-in to DFS1
 
-Perform basic IP and name config with `sconfig`
+Perform basic IP and name config with `sconfig` **(Config DFS2 as well after)**
 * IP: 172.16.1.20
 * Subnet: 255.255.255.0
 * Gateway: 172.16.1.2
