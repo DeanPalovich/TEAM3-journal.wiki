@@ -93,8 +93,28 @@ We utilized ansible to install Nginx on this server
 ![Capture12](https://user-images.githubusercontent.com/89813772/234980285-370e6075-f838-4ebe-8ad3-f0ad28a7b0b5.PNG)
 
 ## Test 6: AD Infrastructure 
+* Log-in to MGMT1
+* Access the AD Users and Computers database
+* Within there should be all of your domain joined systems
+
+![Capture13](https://user-images.githubusercontent.com/89813772/234981342-12565afe-2e54-4808-b009-4b1350833cc2.PNG)
+
+* You can verify the domain name by clicking on the network icon in the bottom right
+
+![Capture14](https://user-images.githubusercontent.com/89813772/234982614-ae500534-ba2d-4a2d-96cf-22e596d55179.PNG)
 
 ## Test 7: Linux-Admins Creation and Deployment
+* Navigate to Users and Computers on MGMT1
+* Click on the users tab and look for the group "Linux-Admins"
+* Verify there is an AD user within the group
+
+![Capture15](https://user-images.githubusercontent.com/89813772/234984687-01051fd6-695a-4823-a7c4-e62632995e41.PNG)
+
+* Navigate over to Util (system we used)
+* Log-in as specified AD user
+* Run sudo -i to elevate and verify sudoers.d file
+
+![Capture16](https://user-images.githubusercontent.com/89813772/234984727-b0416177-e9d9-4e25-bb89-cff706f4d890.PNG)
 
 ## Test 8: Docker Application
 
