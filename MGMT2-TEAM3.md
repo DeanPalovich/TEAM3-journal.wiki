@@ -79,3 +79,34 @@ After completion all systems with the copied RSA key should allow free (password
 
 
 ## Final Milestone
+
+Create Ansible roles by:
+
+       mkdir -p ansible/roles
+
+next go into that directory
+
+       cd ansible/
+
+now you can add a inventory file such as inventory.txt
+
+       nano inventory.txt 
+
+add the following machines
+
+       dhcp1-team3
+       dhcp2-team3
+       util-team3
+
+now you can check the ping by:
+
+       ansible all -m ping -i inventory.txt
+
+You should see a green SUCCESS for each machine
+
+You can also check their Ids by 
+
+       ansible all -a id -i inventory.txt
+
+
+       
