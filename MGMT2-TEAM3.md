@@ -202,5 +202,5 @@ Now run the following command to run the playbook
 
        ansible-playbook -i inventory.txt Apache2.yml
 
-Now Nginx will be on Util-team3 
+Now Apache will be on Util-team3 
        
