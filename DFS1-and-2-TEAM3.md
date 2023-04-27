@@ -13,10 +13,18 @@ Perform basic IP and name config with `sconfig`
 * DNS: 172.16.1.12,13
 * Hostname: DFS1-TEAM3
 
-After config
+After config go into MGMT1 
+
+Install the File Server role to DFS1
 # DFS2 Configuration
 ## Milestone 1
 N/A
 ## Milestone 2
 N/A
 ## Final Milestone
+Same basic config with IP's changed where necessary, further config is done alongside DFS1
+* IP: 172.16.1.21
+* Subnet: 255.255.255.0
+* Gateway: 172.16.1.2
+* DNS: 172.16.1.12,13
+* Hostname: DFS2-TEAM3
