@@ -44,6 +44,6 @@ These commands will show the networks ability to communicate within and outside 
 
 ## Test 6: AD Infrastructure 
 
-## Test 7:
+## Test 7: Linux-Admins Creation and Deployment
 
 
