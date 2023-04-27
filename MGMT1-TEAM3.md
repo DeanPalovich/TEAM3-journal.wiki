@@ -94,6 +94,7 @@ Add a new OU(s) to tie one of the GPO's to
 Arrange the users and computers into the OUs in the manner they'll be affected by them
 
 EX:
+
 ![Capture26](https://user-images.githubusercontent.com/89813772/235003364-ac739b38-8c99-4e1b-8e82-fae4543b767f.PNG)
 
 Once arranged, go into GPO Manager via the tools in MGMT1
