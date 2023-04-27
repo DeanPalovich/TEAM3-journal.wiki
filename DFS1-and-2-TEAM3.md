@@ -22,7 +22,7 @@ N/A
 ## Milestone 2
 N/A
 ## Final Milestone
-Same basic config with IP's changed where necessary, further config is done alongside DFS1
+Same basic config with IP's changed where necessary, **further config is done alongside DFS1**
 * IP: 172.16.1.21
 * Subnet: 255.255.255.0
 * Gateway: 172.16.1.2
