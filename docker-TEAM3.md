@@ -40,3 +40,28 @@ Add the Docker repository to APT sources:
 
 This will also update our package database with the Docker packages from the newly added repo.
 Make sure you are about to install from the Docker repo instead of the default Ubuntu repo:
+      
+      apt-cache policy docker-ce
+
+Finally Installing Docker 
+
+      sudo apt install docker-ce
+
+Docker should now be installed, the daemon started, and the process enabled to start on boot. Check that it’s running:
+
+      sudo systemctl status docker
+
+The output should be similar to the following, showing that the service is active and running:
+
+      Output
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+     Active: active (running) since Tue 2020-05-19 17:00:41 UTC; 17s ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+   Main PID: 24321 (dockerd)
+      Tasks: 8
+     Memory: 46.4M
+     CGroup: /system.slice/docker.service
+             └─24321 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+
