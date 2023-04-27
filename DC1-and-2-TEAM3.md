@@ -26,7 +26,7 @@ After reboot the server should be good to go as the initial DC
 ## Milestone 1
 **THIS WAS DONE AFTER MGMT SETUP**
 
-Perform the same basic config like the last DC
+Perform the same config like the last DC
 	
 * IP: 172.16.1.13
 	
