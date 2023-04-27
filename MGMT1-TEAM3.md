@@ -57,3 +57,18 @@ Update all DNS records as systems are added and IPs are configured
 
 
 ## Final Milestone
+### Create DFS Namespace
+Log-on to MGMT1
+
+Install the following tools to MGMT1
+* DFS Management Tools
+* DFS Namespace
+* DFS Replication
+
+**Install DFS Replication to the two DFS servers as well**
+
+Go into DFS Management
+
+
+
+
