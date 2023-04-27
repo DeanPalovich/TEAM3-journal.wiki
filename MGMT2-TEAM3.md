@@ -183,8 +183,8 @@ Next make a playbook yml for Nginx
 add the following information in the file
 
        ---
-       - name: Install Apache2 package util-team3
-         hosts: util-team3
+       - name: Install Apache2 package mgmt2
+         hosts: localhost
          become: true
          roles: 
          - geerlingguy.apache 
@@ -200,7 +200,7 @@ add the following information in the file
 
 Now run the following command to run the playbook
 
-       ansible-playbook -i inventory.txt Apache2.yml
+       ansible-playbook Apache2.yml
 
-Now Apache will be on Util-team3 
+Now Apache will be on mgmt2
        
