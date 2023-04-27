@@ -13,7 +13,11 @@ Perform basic IP and name config with `sconfig` **(Config DFS2 as well after)**
 * DNS: 172.16.1.12,13
 * Hostname: DFS1-TEAM3
 
-After config go into MGMT1 
+After config go into MGMT1
+
+Enter Computer Management via DFS1 on the Server Manager
+
+Go into shares and create a new share
 
 Install the File Server role to DFS1
 # DFS2 Configuration
