@@ -40,7 +40,11 @@ These commands will show the networks ability to communicate within and outside 
 * Open Powershell
 * Dictate which DC is being used by wks1
 > Run `Write-Host $env:LOGONSERVER`
+* Power down the specified DC
+* Reboot
 
+**Expected Results**
+![Capture5](https://user-images.githubusercontent.com/89813772/234973273-bf6b4d21-302d-4989-b4a5-f5e3be606f22.PNG)
 
 ## Test 3: DHCP Redundancy 
 
