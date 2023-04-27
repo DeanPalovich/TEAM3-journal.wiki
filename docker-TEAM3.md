@@ -93,6 +93,18 @@ Next run the docker compose command by:
 
        sudo docker-compose up -d
 
+make sure firewall is open by 
+
+       sudo ufw status
+
+if status is inactive
+
+       sudo ufw enable
+
+next add port 80 to firewall
+
+       sudo ufw allow 80
+
 Navigate to your site now by 
 
         http://172.16.1.151:80
