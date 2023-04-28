@@ -14,6 +14,7 @@
 * [RVTM Table](https://github.com/DeanPalovich/TEAM3-journal/wiki/RVTM)
 
 ## Network Diagrams
+[Network Diagrams](https://github.com/DeanPalovich/TEAM3-journal/wiki/Network-Diagrams)
 
 ### Order of Configuration and Deployment
 **Finish milestones in order**
